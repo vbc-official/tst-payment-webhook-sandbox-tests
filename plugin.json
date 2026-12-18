@@ -1,0 +1,17 @@
+{
+  "name": "tst-payment-webhook-sandbox-tests",
+  "displayName": "Testing Payment Flows, Refunds, and Webhook Edge Cases Safely (Kiểm thử luồng thanh toán, hoàn tiền và Webhook trong Sandbox)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-payment-webhook-sandbox-tests",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Testing Payment Flows, Refunds, and Webhook Edge Cases Safely | Kiểm thử luồng thanh toán, hoàn tiền và Webhook trong Sandbox - Kiểm thử an toàn payment intent, xác thực 3DS/SCA",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-payment-webhook-sandbox-tests (Kiểm thử luồng thanh toán, hoàn tiền và Webhook trong Sandbox) to my current task",
+    "Validate inputs and checklist for tst-payment-webhook-sandbox-tests"
+  ]
+}
